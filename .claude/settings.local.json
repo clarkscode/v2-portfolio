@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun run build:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(bun add:*)",
+      "Bash(bun remove:*)",
+      "Bash(cat:*)",
+      "Bash(sips:*)",
+      "Bash(for:*)",
+      "Bash(do sips -s format webp \"$f\" --out \"$f%.png.webp\")",
+      "Bash(done)",
+      "Bash(git stash:*)",
+      "Bash(file:*)",
+      "Bash(git checkout:*)",
+      "Bash(git clean:*)",
+      "Bash(git restore:*)",
+      "Bash(git checkout-index:*)",
+      "Bash(git fsck:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
